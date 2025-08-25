@@ -9,6 +9,8 @@ import { MenuButton } from "@mui/base/MenuButton";
 import { Link, useLocation, useNavigate } from "react-router-dom";
 import React from "react";
 import { logout } from "../../redux/action/user";
+import TimezoneBadge from "../Timezone/TimezoneBadge";
+
 import {
   PiAlarm,
   PiBell,
@@ -262,6 +264,11 @@ const Navbar = ({ setShowSidebar, showSidebar, open, setOpen }) => {
                   </IconButton>
                 </Tooltip>
               </Link>
+            </div>
+
+            {/* Timezone */}
+            <div className="hidden sm:flex items-center border-l-[1px] border-l-[#eeeff0] pl-3 pr-1">
+              <TimezoneBadge />
             </div>
             {/* profile */}
             <div className="flex items-center border-l-[1px] border-l-[#eeeff0] hover:bg-gray-100">
